@@ -21,6 +21,14 @@ pencil icon, make the change, and click **Commit changes**.
 | Replace my résumé | `resume.pdf` | Upload a new file with exactly the same name. |
 | Change the navigation, email or social links | `_config.yml` | Edit the labelled settings. |
 
+### Center for Intelligence and Human Affairs
+
+The Center's site now lives in its own repository, `Center-IHA/center-iha.github.io`,
+at https://center-iha.github.io. Only the short Center entry on the Research page
+(the item with `kind: center` in `_data/research.yml`) is maintained here. Op-eds
+listed on the Center's Blog are kept in that repository's `_data/blog.yml`; add new
+AI pieces there as well as to `_data/writing.yml`.
+
 Every data file starts with a comment block explaining each field. Optional fields can simply
 be left out.
 
@@ -77,3 +85,7 @@ assets/projects/     report PDFs and posters
 ```
 
 Old addresses (`/projects/`, `/teaching/`, `/blog/`) redirect to the new pages.
+
+Migration note (2026-11): the former research groups AERIAL and CIRCUIT were consolidated into
+the Center for Intelligence and Human Affairs (https://center-iha.github.io). Neither group had
+its own URL, so no redirects were needed.

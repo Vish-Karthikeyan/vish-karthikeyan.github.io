@@ -58,36 +58,27 @@ sections:
         status: "Paper forthcoming."
 
   # -------------------------------------------------------------------------
-  - heading: "Research Groups"
+  # The Center entry uses a different, text-only layout (kind: center).
+  # Its full content lives on the Center's own site, https://center-iha.github.io
+  # (repository Center-IHA/center-iha.github.io). Only the short summary below appears on this page.
+  - heading: "Research Center"
     items:
 
-      - title: "CIRCUIT"
-        title_full: "Constitutional Inquiry Into Reasoning, Causation, Understanding, Intelligence, and Technology"
-        image: "https://i.insider.com/66bb69f5955b01c3294e0843?width=700"
+      - kind: center
+        title: "Center for Intelligence and Human Affairs"
+        tagline: "Independent research in artificial intelligence, human behavior, and law."
+        role: "Lead Investigator"
         description: |
-          CIRCUIT is a legal research group aiming to advance inquiry into the intersections of constitutional doctrine, theories of causation and agency, and the rapidly evolving capabilities of AI systems.
-        aims_intro: "Through our work, we aspire to:"
-        aims:
-          - "develop rigorous legal and conceptual frameworks for understanding how AI-mediated interactions affect questions of speech, intent, causation, responsibility, autonomy, and state action; and"
-          - "conduct empirical legal analyses to identify how courts apply existing doctrines to technologically novel disputes, and to evaluate whether emerging patterns of judicial reasoning adequately capture the distinctive properties of AI systems."
-        current_work:
-          title: "A Participatory Causation Model of Speech for Conversational AI Liability: Chatbots, Agentic AI and the Future of Human Interaction"
-          description: "I am developing a legal framework for conversational AI liability that examines how a recipient’s independent judgment mediates the relationship between speech and harm. My current draft establishes a participatory causation model and examines its relationship to case law on incitement and communicative assistance. Ongoing work includes empirical testing and extensions to chatbot regulation, product liability, and agentic AI."
-        center_button: { label: "Join", url: "mailto:vkarthikeyan@stanford.edu?subject=Joining%20CIRCUIT" }
-
-      - title: "AERIAL"
-        title_full: "Agentic Emergence, Reasoning, Interaction, Alignment and Language"
-        image: "https://images.wsj.net/im-57452953?width=700&height=513"
-        description: |
-          AERIAL is a multidisciplinary research group comprising students across technical fields from around the world.
-        aims_intro: "Its primary goals are to:"
-        aims:
-          - "understand the properties and behaviors of (societies of) agentic natural-language systems via empirical analyses of model outputs and reasoning traces;"
-          - "investigate how model volition and reasoning emerge through natural-language interaction, how these processes acquire political valence, and when language-mediated reasoning supports or undermines the pursuit of truth; and"
-          - "develop controlled behavioral evaluations, causal interventions on prompts and reasoning traces, and multi-agent experiments to identify the mechanisms underlying the above."
-        current_work:
-          title: "Forthcoming."
-        center_button: { label: "Join", url: "mailto:vkarthikeyan@stanford.edu?subject=Joining%20AERIAL" }
+          The Center for Intelligence and Human Affairs is a multidisciplinary research organization bringing together empirical machine learning, mechanistic interpretability, human-centered AI research, and legal scholarship. Its work investigates the behavior and mechanisms of intelligent systems, their interactions with individuals and society, and the implications of emerging technologies for liberty, autonomy, and responsibility.
+        # Ongoing projects (links go to the project pages on the Center site).
+        projects:
+          - { title: "A Participatory Causation Model of Speech for Conversational AI Liability", url: "https://center-iha.github.io/projects/participatory-causation/" }
+          - { title: "I Think Therefore It Is: How User Beliefs Trump Credible Evidence Uptake in LLMs", url: "https://center-iha.github.io/projects/i-think-therefore-it-is/" }
+          - { title: "The Next-Token Paradox: From Language Prediction to Autonomous Agency", url: "https://center-iha.github.io/projects/next-token-paradox/" }
+          - { title: "Biased Biases: AI Bias Research Needs Human Baselines", url: "https://center-iha.github.io/projects/biased-biases/" }
+          - { title: "Phantom Features: Provable Conditions for Protected-Attribute Reconstruction", url: "https://center-iha.github.io/projects/phantom-features/" }
+          - { title: "Discrimination Without a Discriminator: Learned Proxies, But-For Causation, and the Intent Requirement", url: "https://center-iha.github.io/projects/discrimination-without-a-discriminator/" }
+        link: { label: "Explore the Center", url: "https://center-iha.github.io/" }
 
   # -------------------------------------------------------------------------
   - heading: "Other Work"

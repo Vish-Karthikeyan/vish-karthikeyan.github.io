@@ -117,6 +117,17 @@ ol.roman li::before{content:"(" counter(r,lower-roman) ")";position:absolute;lef
 .current .label{font-family:"LM Roman Caps","LM Roman",serif;letter-spacing:.04em;font-size:.9rem;color:var(--cardinal);display:block}
 .current .cw-desc{margin:.45rem 0 0;font-size:.95rem}
 
+/* ---- Research: Center entry (text-only, kind: center) ------------ */
+.center-entry{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--ink);padding:1.3rem 1.4rem 1.2rem;margin:0 0 1rem}
+.center-entry .inst-name{font-family:"LM Roman Display","LM Roman",serif;font-weight:400;font-size:1.7rem;line-height:1.15;margin:0 0 .35rem}
+.center-entry .inst-name a{color:var(--ink)}
+.center-entry .inst-name a:hover{color:var(--cardinal);text-decoration:none}
+.center-entry .inst-tag{font-style:italic;color:var(--grey);margin:0 0 .7rem}
+.center-entry .inst-projects{margin:.35rem 0 0;padding-left:1.1rem;font-size:.95rem}
+.center-entry .inst-projects li{margin:0 0 .2rem}
+.center-entry .inst-link{margin:.9rem 0 0}
+.center-entry p:last-child{margin-bottom:0}
+
 /* ---- Discourse page: entries ------------------------------------------- */
 .entry{margin:0 0 1.6rem}
 .entry h3{font-weight:700;font-size:1.06rem;margin:0 0 .2rem}

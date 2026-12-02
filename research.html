@@ -12,6 +12,21 @@ redirect_from:
 {% for section in data.sections %}
 <h2 class="sec">{{ section.heading }}</h2>
 {% for item in section.items %}
+{% if item.kind == "center" %}
+<article class="center-entry">
+  <h3 class="inst-name"><a href="{{ item.link.url | relative_url }}">{{ item.title }}</a></h3>
+  {% if item.tagline %}<p class="inst-tag">{{ item.tagline }}</p>{% endif %}
+  {% if item.role %}<p class="meta"><span class="label">Role</span> {{ item.role }}</p>{% endif %}
+  {{ item.description | markdownify }}
+  {% if item.projects %}
+  <div class="current"><span class="label">Ongoing research</span>
+    <ul class="inst-projects">{% for p in item.projects %}<li>{% if p.url %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+  {% if item.link %}<p class="inst-link"><a class="btn" href="{{ item.link.url | relative_url }}">{{ item.link.label }}&nbsp;→</a></p>{% endif %}
+</article>
+{% continue %}
+{% endif %}
 <article class="card">
   {% if item.image %}
     {% if item.image contains '://' %}{% assign img = item.image %}{% else %}{% assign img = item.image | relative_url %}{% endif %}
