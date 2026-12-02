@@ -25,6 +25,13 @@ affiliations:
     bar_color: "#1D3C6A"
     lines:
       - { text: "Research Associate", url: "https://hai.stanford.edu/" }
+  - logo: "/assets/images/ciha-logo.png"
+    logo_alt: "Center for Intelligence and Human Affairs"
+    logo_width: "13rem"
+    logo_url: "https://center-iha.github.io/"
+    bar_color: "#D2C295"
+    lines:
+      - { text: "Founder and Lead Investigator", url: "https://center-iha.github.io/" }
 ---
 
 <!--
